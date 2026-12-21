@@ -1,8 +1,10 @@
 # Diagram-as-Code Architect
 
-**Automated documentation tool that converts Spring Boot source code or Terraform files into Mermaid.js diagrams using LLM-powered code analysis.**
+![Status: Deprecated](https://img.shields.io/badge/status-deprecated%20%C2%B7%202026--12--20-lightgrey)
 
-**Live Demo:** https://diagram-architect.jking.ai/
+> **Deprecated on December 20, 2026.** This experiment is no longer maintained, and its hosted demo has been shut down. It was built on LLM models that newer releases have since replaced. The code stays here for reference. Write-up: https://labs.jking.ai/projects/diagram-as-code-architect
+
+**Automated documentation tool that converts Spring Boot source code or Terraform files into Mermaid.js diagrams using LLM-powered code analysis.**
 
 **Project Status:** All 3 phases complete (22/22 deliverables)
 
@@ -104,7 +106,7 @@ The project is considered **done** when all of the following are true:
 1. **Code-to-Diagram Generation Works:** A user can submit Spring Boot source code or Terraform files via the API and receive valid Mermaid.js diagram syntax in response.
 2. **Multiple Diagram Types Supported:** The system can generate at least three diagram types: flowcharts (architecture/component diagrams), sequence diagrams, and class diagrams for Java code, plus infrastructure topology diagrams for Terraform.
 3. **Frontend Renders Diagrams:** A browser-based UI allows users to paste code, select a diagram type, and see the rendered Mermaid.js diagram with options to copy the Mermaid syntax or export as PNG/SVG.
-4. **Deployed End-to-End:** The backend runs on Cloud Run and the frontend is hosted on Firebase Hosting.
+4. **Deployable End-to-End:** The backend is built for Cloud Run and the frontend for Firebase Hosting.
 5. **Health Check Passes:** A `/health` endpoint confirms the service and its dependencies (Gemini model) are operational.
 6. **Demo-Ready:** A scripted demo can walk through submitting sample Spring Boot code, generating 2-3 diagram types, and rendering them in the browser.
 
