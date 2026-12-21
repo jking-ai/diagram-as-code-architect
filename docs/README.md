@@ -2,8 +2,6 @@
 
 **Automated documentation tool that converts Spring Boot source code or Terraform files into Mermaid.js diagrams using LLM-powered code analysis.**
 
-**Live Demo:** https://diagram-architect.jking.ai/
-
 ---
 
 ## Problem Statement
@@ -74,7 +72,7 @@ The project is considered **done** when all of the following are true:
 1. **Code-to-Diagram Generation Works:** A user can submit Spring Boot source code or Terraform files via the API and receive valid Mermaid.js diagram syntax in response.
 2. **Multiple Diagram Types Supported:** The system can generate at least three diagram types: flowcharts, sequence diagrams, and class diagrams for Java code, plus infrastructure topology diagrams for Terraform.
 3. **Frontend Renders Diagrams:** A browser-based UI allows users to paste code, select a diagram type, and see the rendered Mermaid.js diagram with options to copy the Mermaid syntax or export as PNG/SVG.
-4. **Deployed End-to-End:** The backend runs on Cloud Run and the frontend is hosted on Firebase Hosting, with API key authentication securing the backend.
+4. **Deployable End-to-End:** The backend is built for Cloud Run and the frontend for Firebase Hosting, with API key authentication securing the backend.
 5. **Health Check Passes:** A `/health` endpoint confirms the service and its dependencies (Gemini model) are operational.
 6. **Demo-Ready:** A scripted demo can walk through submitting sample Spring Boot code, generating 2-3 diagram types, and rendering them in the browser.
 

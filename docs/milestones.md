@@ -282,7 +282,7 @@ This document defines three development phases with concrete deliverables and ac
 - [x] Deployed with `firebase deploy --only hosting`.
 
 **Acceptance Criteria:**
-- [x] The frontend is accessible at https://diagram-architect.web.app/.
+- [x] The frontend is accessible at its Firebase Hosting URL.
 - [x] The frontend successfully calls the Cloud Run backend and renders diagrams.
 
 #### 3.5 Unit and Integration Tests ✅
@@ -346,7 +346,7 @@ This document defines three development phases with concrete deliverables and ac
 - [x] Frontend makes same-origin API calls; the proxy transparently adds authentication.
 
 **Acceptance Criteria:**
-- [x] Frontend at `diagram-architect.web.app` can generate diagrams without exposing the API key.
+- [x] Frontend on Firebase Hosting can generate diagrams without exposing the API key.
 - [x] Direct Cloud Run access without API key returns 401.
 - [x] `firebase deploy --only functions` deploys the proxy successfully.
 
